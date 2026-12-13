@@ -1,11 +1,16 @@
 # Paired Eval Ledger
 
+<!-- studio-checkout -->
+[![Buy Studio Edition ($29) — Instant Download](https://img.shields.io/badge/Buy%20Studio%20Edition%20%C2%B7%20%2429-Instant%20Download-086149?style=for-the-badge)](https://app.lava.top/products/34a253a7-e8b2-4b4d-b0fa-f1638fa376d7)
+
+**Paired Eval Ledger Studio** · Before rollout, catch cost and p95 latency regressions hidden by a better average score. [Try the free browser checker](https://developer-release-checks.peakedart9.chatgpt.site/#eval)
+<!-- /studio-checkout -->
+
 [![License: MIT](https://img.shields.io/badge/license-MIT-12654c.svg)](https://github.com/vova12345678910/paired-eval-ledger/blob/main/LICENSE)
 Free checker and CLI under MIT. Paid downloads are licensed separately.
 
 Catch missing test cases before a higher mean score wins. The free Action checks case IDs and mean loss on scored JSONL without calling a model.
 
-**[Try the browser demo](https://developer-release-checks.peakedart9.chatgpt.site/#eval) · [Buy Paired Eval Ledger Studio for $29 once](https://app.lava.top/products/34a253a7-e8b2-4b4d-b0fa-f1638fa376d7)**
 
 **Paid edition** — Set cohort limits, compare p95 latency and cost, and export JUnit, JSON and HTML.
 
