@@ -1,5 +1,5 @@
 name: Paired Eval Ledger
-description: "Check that two scored JSONL eval runs cover the same cases and pass a mean score regression threshold."
+description: "Check paired JSONL scores and slice regressions with p95 latency and total cost by cohort."
 author: Paired Eval Ledger
 branding:
   icon: bar-chart-2
@@ -14,6 +14,9 @@ inputs:
   max-score-drop:
     description: "Largest permitted loss in mean score on a 0 to 1 scale"
     default: '0'
+  max-slice-drop:
+    description: "Optional absolute mean score loss allowed per slice, from 0 to 1"
+    default: ''
 runs:
   using: composite
   steps:
@@ -22,5 +25,6 @@ runs:
         PEL_BASE: ${{ inputs.baseline }}
         PEL_HEAD: ${{ inputs.candidate }}
         PEL_DROP: ${{ inputs.max-score-drop }}
+        PEL_SLICE_DROP: ${{ inputs.max-slice-drop }}
         PEL_ACTION: ${{ github.action_path }}
       run: python3 "$PEL_ACTION/check.py"

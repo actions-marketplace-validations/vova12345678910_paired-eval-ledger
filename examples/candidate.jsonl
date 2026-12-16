@@ -1,0 +1,2 @@
+{"id":"b","slice":"search","score":0.8,"latency_ms":130,"cost_usd":0.004}
+{"id":"a","slice":"billing","score":0.8,"latency_ms":710,"cost_usd":0.007}

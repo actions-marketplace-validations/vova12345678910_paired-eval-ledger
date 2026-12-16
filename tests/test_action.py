@@ -21,7 +21,7 @@ class ActionTests(unittest.TestCase):
         lines = (ROOT / "action.yml").read_text(encoding="utf-8").splitlines()
         values = [line.split(":", 1)[1].strip() for line in lines
                   if line.lstrip().startswith("description:")]
-        self.assertEqual(len(values), 4)
+        self.assertEqual(len(values), 5)
         for value in values:
             self.assertTrue(value.startswith('"') and json.loads(value).strip())
 
