@@ -62,5 +62,5 @@ Exit 0 means the check passed. Exit 1 flags a finding. Exit 2 indicates an input
 Apply different limits by cohort, gate latency and cost, and share HTML, JSON and JUnit reports. [View a sample report](https://developer-release-checks.peakedart9.chatgpt.site/samples/eval-example.html).
 
 <!-- studio-checkout -->
-[**Paired Eval Ledger Studio · $19 one-time download**](https://app.lava.top/products/34a253a7-e8b2-4b4d-b0fa-f1638fa376d7)
+[**Paired Eval Ledger Studio · $19 one-time download · USDT BEP20**](https://developer-qa-checkout-counts.peakedart9.chatgpt.site/buy/paired-eval)
 <!-- /studio-checkout -->
